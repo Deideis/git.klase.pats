@@ -1,1 +1,4 @@
 print("hey:)")
+if 1 < 2:
+    print("yo")
+    
